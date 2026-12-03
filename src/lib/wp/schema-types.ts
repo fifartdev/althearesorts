@@ -342,6 +342,10 @@ export type SpaPage = {
     download_label: { en: string; el: string }
     close_label: { en: string; el: string }
   }
+  packages: {
+    label: { en: string; el: string }
+    heading: { en: string; el: string }
+  }
   philosophy: {
     label: { en: string; el: string }
     heading: { en: string; el: string }
@@ -694,6 +698,7 @@ export type A11yPage = {
     contact_reservations: { en: string; el: string }
     contact_map: { en: string; el: string }
     contact_form: { en: string; el: string }
+    spa_packages: { en: string; el: string }
   }
 }
 
@@ -864,6 +869,18 @@ export type OfferFields = {
   image_alt: { en: string; el: string }
 }
 
+export type SpaPackageFields = {
+  title: { en: string; el: string }
+  body: { en: string; el: string }
+  includes_label: { en: string; el: string }
+  includes: { en: string; el: string }
+  note_title: { en: string; el: string }
+  note_text: { en: string; el: string }
+  cta_label: { en: string; el: string }
+  booking_url: string
+  image_alt: { en: string; el: string }
+}
+
 export type ReasonFields = {
   title: { en: string; el: string }
   body: { en: string; el: string }
@@ -879,6 +896,7 @@ export type ItemFields = {
   althea_spa_item: SpaItemFields
   althea_sight: SightFields
   althea_offer: OfferFields
+  althea_spa_package: SpaPackageFields
   althea_reason: ReasonFields
 }
 export type ItemType = keyof ItemFields
@@ -894,6 +912,7 @@ export type TaxonomyOf = {
   althea_spa_item: never
   althea_sight: never
   althea_offer: never
+  althea_spa_package: never
   althea_reason: never
 }
 export type Taxonomy = "althea_faq_cat" | "althea_gallery_cat"

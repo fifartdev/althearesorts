@@ -1184,6 +1184,16 @@
             "el": "Κλείσιμο"
           }
         },
+        "packages": {
+          "label": {
+            "en": "Spa Packages",
+            "el": "Πακέτα Spa"
+          },
+          "heading": {
+            "en": "Ocean Spa <em>Packages</em>",
+            "el": "Πακέτα <em>Ocean Spa</em>"
+          }
+        },
         "philosophy": {
           "label": {
             "en": "Sustainability",
@@ -2189,6 +2199,10 @@
           "contact_form": {
             "en": "Contact form",
             "el": ""
+          },
+          "spa_packages": {
+            "en": "Spa packages",
+            "el": "Πακέτα Spa"
           }
         }
       }
@@ -5963,6 +5977,7 @@
         }
       }
     ],
+    "althea_spa_package": [],
     "althea_reason": [
       {
         "slug": "reason-1",

@@ -171,6 +171,22 @@
         { "key": "image_alt", "type": "text", "label": "Image alt text", "l": true }
       ]
     },
+    "althea_spa_package": {
+      "label": "Spa packages", "singular": "Spa package", "restBase": "althea-spa-packages", "icon": "dashicons-heart",
+      "supports": ["title", "thumbnail", "page-attributes"],
+      "help": "Packages shown in the 'Spa packages' section of the Ocean Spa page, in Order. Drafts are not shown.",
+      "fields": [
+        { "key": "title", "type": "html", "label": "Title", "l": true, "help": "Shown as the package heading. <em>italic</em> for a second line style." },
+        { "key": "body", "type": "textarea", "label": "Intro", "l": true },
+        { "key": "includes_label", "type": "text", "label": "'Included' heading", "l": true, "help": "e.g. The package includes." },
+        { "key": "includes", "type": "lines", "label": "Included in the package", "l": true, "help": "One item per line." },
+        { "key": "note_title", "type": "text", "label": "Note title", "l": true, "help": "Optional note under the button." },
+        { "key": "note_text", "type": "textarea", "label": "Note text", "l": true },
+        { "key": "cta_label", "type": "text", "label": "Booking button label", "l": true },
+        { "key": "booking_url", "type": "url", "label": "Booking link", "help": "The booking engine link for this package. Empty = the central booking link (Settings → Booking)." },
+        { "key": "image_alt", "type": "text", "label": "Image alt text", "l": true }
+      ]
+    },
     "althea_reason": {
       "label": "Booking reasons", "singular": "Booking reason", "restBase": "althea-reasons", "icon": "dashicons-yes-alt",
       "supports": ["title", "page-attributes"],
@@ -527,6 +543,10 @@
         { "key": "download_label", "type": "text", "label": "\"Download\" button", "l": true },
         { "key": "close_label", "type": "text", "label": "\"Close\" button", "l": true }
       ]},
+      { "key": "packages", "label": "Spa packages", "fields": [
+        { "key": "label", "type": "text", "label": "Label", "l": true },
+        { "key": "heading", "type": "html", "label": "Heading", "l": true, "help": "Shown above the packages (Althea → Spa packages)." }
+      ]},
       { "key": "philosophy", "label": "Oceanis philosophy", "fields": [
         { "key": "label", "type": "text", "label": "Label", "l": true },
         { "key": "heading", "type": "html", "label": "Heading", "l": true },
@@ -812,7 +832,8 @@
         { "key": "contact_info", "type": "text", "label": "Contact: email link", "l": true, "help": "{email} is replaced by the address." },
         { "key": "contact_reservations", "type": "text", "label": "Contact: reservations email link", "l": true, "help": "{email} is replaced by the address." },
         { "key": "contact_map", "type": "text", "label": "Contact map", "l": true },
-        { "key": "contact_form", "type": "text", "label": "Contact form", "l": true }
+        { "key": "contact_form", "type": "text", "label": "Contact form", "l": true },
+        { "key": "spa_packages", "type": "text", "label": "Spa packages section", "l": true }
       ]}
     ]},
 
