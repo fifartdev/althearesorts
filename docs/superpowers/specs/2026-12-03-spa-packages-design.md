@@ -26,6 +26,6 @@ Promote Ocean Spa packages (first: *Althea Weekend Spa Getaway*) on the Spa page
 - Section heading proposal: EN "Spa Packages" / *Ocean Spa Packages*; EL "Πακέτα Spa" / *Πακέτα Ocean Spa*.
 - Book Now label: EN "Book Now" / EL "Κράτηση".
 
-## Open (client)
-- Massage wording: Greek says "relaxing massage", English says "deep tissue massage". Which one?
-- The package's own booking-engine link (until then the button uses the central link).
+## Decided (client, 2026-12-03)
+- Massage wording: **relaxing massage** in both languages ("One 45-minute relaxing massage per person per night").
+- Booking link: empty for now, so the button uses the central booking link; a package-specific link can be entered later in the package's "Booking link" field.
