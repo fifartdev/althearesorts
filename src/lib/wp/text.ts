@@ -169,3 +169,6 @@ export function blocksToSections(blocks: Block[]): ArticleSection[] {
   }
   return sections
 }
+
+/** A translated field in the given language, falling back to English when the translation is empty. */
+export const tr = (field: { en: string; el?: string }, locale: 'en' | 'el') => (locale === 'el' && field.el) || field.en

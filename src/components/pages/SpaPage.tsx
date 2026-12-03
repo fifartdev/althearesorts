@@ -5,6 +5,7 @@ import { SectionLabel } from '@/components/ui/SectionLabel'
 import { GoldLine } from '@/components/ui/GoldLine'
 import { FinalBookingCTA } from '@/components/sections/FinalBookingCTA'
 import { SpaMenuLightbox } from '@/components/ui/SpaMenuLightbox'
+import { SpaPackages } from '@/components/sections/SpaPackages'
 import { buildSpaSchema } from '@/lib/seo'
 import { getItems, getPage, getSettings, src } from '@/lib/wp/api'
 import { getLabels } from '@/lib/wp/site'
@@ -243,6 +244,9 @@ export async function SpaPage({ locale }: { locale: Locale }) {
           </div>
         </div>
       </section>
+
+      {/* Spa packages (Althea → Spa packages) */}
+      <SpaPackages locale={locale} />
 
       {/* Oceanis Philosophy */}
       <section className="section-padding bg-[#f2f8fb]">
