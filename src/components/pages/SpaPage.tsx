@@ -60,6 +60,9 @@ export async function SpaPage({ locale }: { locale: Locale }) {
         </div>
       </section>
 
+      {/* Spa packages (Althea → Spa packages), first after the hero */}
+      <SpaPackages locale={locale} />
+
       {/* Intro */}
       <section className="section-padding bg-white">
         <div className="container-luxury">
@@ -244,9 +247,6 @@ export async function SpaPage({ locale }: { locale: Locale }) {
           </div>
         </div>
       </section>
-
-      {/* Spa packages (Althea → Spa packages) */}
-      <SpaPackages locale={locale} />
 
       {/* Oceanis Philosophy */}
       <section className="section-padding bg-[#f2f8fb]">
