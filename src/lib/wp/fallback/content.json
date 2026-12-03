@@ -1424,22 +1424,22 @@
         },
         "offer": {
           "label": {
-            "en": "Active Offer",
-            "el": "Ενεργή Προσφορά"
+            "en": "Offers",
+            "el": "Προσφορές"
           }
         },
         "seo": {
           "title": {
-            "en": "Stay 3, Pay 2 — Special Offer",
-            "el": "Μείνετε 3, Πληρώστε 2 — Ειδική Προσφορά"
+            "en": "Special Offers",
+            "el": "Ειδικές Προσφορές"
           },
           "description": {
-            "en": "Book three nights at Althea Resorts & Spa and pay for only two. A simple way to spend more time by the Corinthian Gulf, available exclusively through direct booking.",
-            "el": "Κλείστε τρεις διανυκτερεύσεις στην Althea Resorts & Spa και πληρώστε μόνο για δύο. Ένας απλός τρόπος να μείνετε περισσότερο δίπλα στον Κορινθιακό Κόλπο, αποκλειστικά με απευθείας κράτηση."
+            "en": "",
+            "el": ""
           },
           "keywords": {
-            "en": "Althea Resorts offers\nStay 3 Pay 2 hotel offer\nluxury resort near Athens\ndirect booking hotel Corinthia\nfree night hotel offer Greece",
-            "el": "προσφορές Althea Resorts\nμείνετε 3 πληρώστε 2\nluxury resort κοντά Αθήνα\nάμεση κράτηση ξενοδοχείο Κορινθία\nδωρεάν διανυκτέρευση προσφορά Ελλάδα"
+            "en": "",
+            "el": ""
           },
           "image": null
         }
@@ -5936,27 +5936,27 @@
           },
           "heading": {
             "en": "Let the Festive Moments Begin<br><em>at Althea Resorts &amp; Spa.</em>",
-            "el": "Let the Festive Moments Begin<br><em>at Althea Resorts &amp; Spa.</em>"
+            "el": "Αφήστε τη μαγεία των γιορτών να ξεκινήσει<br><em>στο Althea Resorts &amp; Spa.</em>"
           },
           "body": {
             "en": "Welcome Christmas and the New Year with moments of warmth, relaxation and exceptional hospitality. Indulge in festive culinary experiences, share precious moments with your loved ones and treat yourself to a rejuvenating escape at Ocean Spa.\nDiscover our festive packages and make this holiday season truly special.",
-            "el": "Welcome Christmas and the New Year with moments of warmth, relaxation and exceptional hospitality. Indulge in festive culinary experiences, share precious moments with your loved ones and treat yourself to a rejuvenating escape at Ocean Spa.\nDiscover our festive packages and make this holiday season truly special."
+            "el": "Υποδεχθείτε τα Χριστούγεννα και την Πρωτοχρονιά  με στιγμές ζεστασιάς, χαλάρωσης και  απαράμιλλης φιλοξενίας. Απολαύστε μοναδικές εορταστικές γαστρονομικές εμπειρίες, μοιραστείτε πολύτιμες στιγμές με τα αγαπημένα σας πρόσωπα και χαρίστε στον εαυτό σας μια αναζωογονητική εμπειρία  στο Ocean Spa.\nΑνακαλύψτε τα εορταστικά μας πακέτα και κάντε τις φετινές γιορτές πραγματικά ξεχωριστές."
           },
           "includes_label": {
             "en": "The package includes",
             "el": "Το πακέτο περιλαμβάνει"
           },
           "includes": {
-            "en": "Festive welcome treat upon arrival\nFestive Christmas Eve & New Year's Eve Dinner\nChristmas Day & New Year's Day Festive Brunch\nComplimentary access to the heated indoor swimming pool and sauna (reservation required)\n15% discount on all Spa treatments",
-            "el": "Εορταστικό καλωσόρισμα στο δωμάτιο κατά την άφιξη.\nΕορταστικό δείπνο παραμονή Χριστουγέννων & Πρωτοχρονιάς.\nΕορταστικό brunch ανήμερα Χριστουγέννων & Πρωτοχρονιάς.\nΔωρεάν χρήση της εσωτερικής θερμαινόμενης πισίνας και της σάουνας (κατόπιν κράτησης).\n15% έκπτωση σε όλες τις θεραπείες Spa."
+            "en": "Festive welcome treat upon arrival\nChristmas Eve & New Year’s Eve festive dinners with live music.\nChristmas Day & New Year's Day Festive Brunch\nComplimentary access to the heated indoor swimming pool and sauna (reservation required)\n15% discount on all Spa treatments",
+            "el": "Εορταστικό καλωσόρισμα στο δωμάτιο κατά την άφιξη.\nΕορταστικό δείπνο με ζωντανή μουσική την παραμονή των Χριστουγέννων και της Πρωτοχρονιάς.\nΕορταστικό brunch ανήμερα Χριστουγέννων & Πρωτοχρονιάς.\nΔωρεάν χρήση της εσωτερικής θερμαινόμενης πισίνας και της σάουνας (κατόπιν κράτησης).\n15% έκπτωση σε όλες τις θεραπείες Spa."
           },
           "note_title": {
-            "en": "",
-            "el": ""
+            "en": "Stay Longer, Enjoy More!",
+            "el": "Μείνετε περισσότερο, απολαύστε περισσότερα!"
           },
           "note_text": {
-            "en": "",
-            "el": ""
+            "en": "Discover exclusive rates for extended festive stays, with discounts of up to 30%.",
+            "el": "Ανακαλύψτε προνομιακές τιμές για πολυήμερες διαμονές, καθ’ όλη την διάρκεια της εορταστικής περιόδου με εκπτώσεις έως 30%."
           },
           "cta_label": {
             "en": "Book the Package",
