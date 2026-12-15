@@ -3,6 +3,7 @@ import { pageMetadata } from '@/lib/wp/metadata'
 
 import { Hero } from '@/components/sections/Hero'
 import { BrandIntro } from '@/components/sections/BrandIntro'
+import { ShortGetaways } from '@/components/sections/ShortGetaways'
 import { RoomsShowcase } from '@/components/sections/RoomsShowcase'
 import { ExperiencesHighlight } from '@/components/sections/ExperiencesHighlight'
 import { GastronomySection } from '@/components/sections/GastronomySection'
@@ -22,6 +23,7 @@ export default function GreekHomePage() {
     <main id="main-content">
       <Hero locale="el" />
       <BrandIntro locale="el" />
+      <ShortGetaways locale="el" />
       <RoomsShowcase locale="el" />
       <ExperiencesHighlight locale="el" />
       <GastronomySection locale="el" />
