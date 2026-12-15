@@ -328,7 +328,7 @@
         { "key": "paragraphs", "type": "paragraphs", "label": "Text", "l": true },
         { "key": "image", "type": "image", "label": "Main image (optional)" },
         { "key": "image_alt", "type": "text", "label": "Main image alt", "l": true },
-        { "key": "image2", "type": "image", "label": "Second image (optional)", "help": "Shown smaller, over the corner of the main image." },
+        { "key": "image2", "type": "image", "label": "Second image (optional)", "help": "Shown smaller, beside the main image and set a little lower." },
         { "key": "image2_alt", "type": "text", "label": "Second image alt", "l": true },
         { "key": "show_button", "type": "bool", "label": "Show booking button" },
         { "key": "cta", "type": "text", "label": "Button label", "l": true },
