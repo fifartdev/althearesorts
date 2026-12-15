@@ -101,6 +101,20 @@ export type HomePage = {
     image2: Media | null
     image2_alt: { en: string; el: string }
   }
+  getaways: {
+    show: boolean
+    label: { en: string; el: string }
+    heading: { en: string; el: string }
+    subheading: { en: string; el: string }
+    paragraphs: { en: string; el: string }
+    image: Media | null
+    image_alt: { en: string; el: string }
+    image2: Media | null
+    image2_alt: { en: string; el: string }
+    show_button: boolean
+    cta: { en: string; el: string }
+    cta_url: string
+  }
   rooms_showcase: {
     label: { en: string; el: string }
     heading: { en: string; el: string }
@@ -676,6 +690,7 @@ export type A11yPage = {
     location: { en: string; el: string }
     journal: { en: string; el: string }
     direct_booking: { en: string; el: string }
+    getaways: { en: string; el: string }
   }
   pages: {
     about: { en: string; el: string }

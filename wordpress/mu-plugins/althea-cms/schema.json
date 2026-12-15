@@ -320,6 +320,20 @@
         { "key": "image2", "type": "image", "label": "Square image" },
         { "key": "image2_alt", "type": "text", "label": "Square image alt", "l": true }
       ]},
+      { "key": "getaways", "label": "Short Getaways (seasonal)", "fields": [
+        { "key": "show", "type": "bool", "label": "Show this section", "help": "Untick to hide the whole section from the homepage." },
+        { "key": "label", "type": "text", "label": "Label", "l": true, "help": "Small line above the title, e.g. Winter 2026/27." },
+        { "key": "heading", "type": "html", "label": "Title", "l": true },
+        { "key": "subheading", "type": "textarea", "label": "Subtitle", "l": true },
+        { "key": "paragraphs", "type": "paragraphs", "label": "Text", "l": true },
+        { "key": "image", "type": "image", "label": "Main image (optional)" },
+        { "key": "image_alt", "type": "text", "label": "Main image alt", "l": true },
+        { "key": "image2", "type": "image", "label": "Second image (optional)", "help": "Shown smaller, over the corner of the main image." },
+        { "key": "image2_alt", "type": "text", "label": "Second image alt", "l": true },
+        { "key": "show_button", "type": "bool", "label": "Show booking button" },
+        { "key": "cta", "type": "text", "label": "Button label", "l": true },
+        { "key": "cta_url", "type": "url", "label": "Button link", "help": "Empty = the central booking link (Settings → Booking)." }
+      ]},
       { "key": "rooms_showcase", "label": "Rooms", "fields": [
         { "key": "label", "type": "text", "label": "Label", "l": true },
         { "key": "heading", "type": "html", "label": "Heading", "l": true },
@@ -810,7 +824,8 @@
         { "key": "testimonials", "type": "text", "label": "Testimonials", "l": true },
         { "key": "location", "type": "text", "label": "Location", "l": true },
         { "key": "journal", "type": "text", "label": "Blog", "l": true },
-        { "key": "direct_booking", "type": "text", "label": "Reasons to book direct", "l": true }
+        { "key": "direct_booking", "type": "text", "label": "Reasons to book direct", "l": true },
+        { "key": "getaways", "type": "text", "label": "Short Getaways", "l": true }
       ]},
       { "key": "pages", "label": "Pages", "fields": [
         { "key": "about", "type": "text", "label": "About hero", "l": true },

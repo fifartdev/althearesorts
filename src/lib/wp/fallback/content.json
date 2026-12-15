@@ -271,6 +271,43 @@
             "el": "Althea Resorts — Corinthian Gulf views from Ano Loutro"
           }
         },
+        "getaways": {
+          "show": false,
+          "label": {
+            "en": "Winter 2026/27",
+            "el": "Χειμώνας 2026/27"
+          },
+          "heading": {
+            "en": "Short <em>Getaways</em>",
+            "el": "Κοντινές <em>αποδράσεις</em>"
+          },
+          "subheading": {
+            "en": "Winter stays close to two of the most popular ski areas in Greece (Trikala Korinthias and Kalavryta)",
+            "el": "Χειμερινή διαμονή ανάμεσα σε 2 δημοφιλείς προορισμούς (Τρίκαλα Κορινθίας και Καλάβρυτα)"
+          },
+          "paragraphs": {
+            "en": "Make Althea Exclusive Resort & Spa in Ano Loutro, Xylokastro, your base for exploring two of the most popular ski resort areas of Greece. Trikala Korinthias along with the Ziria Ski Center, or the traditional and historic village of Kalavryta along with the Chelmos Ski Center.\n\nAfter a day of exploring breathtaking mountains and landscapes, unwind with a spa treatment and round off the evening with dinner at our restaurant.",
+            "el": "Με αφετηρία το Althea Exclusive Resort & Spa στο Άνω Λουτρό Ξυλοκάστρου, ανακαλύψτε τα ορεινά χωριά των Τρικάλων Κορινθίας και το χιονοδρομικό της Ζήρειας ή τον παραδοσιακό οικισμό των Καλαβρύτων και το χιονοδρομικό του Χελμού, σε απόσταση μισής έως μίας ώρας από το ξενοδοχείο.\n\nΜετά τις εξορμήσεις σας, χαλαρώστε με μια θεραπεία στο spa και ολοκληρώστε τη μέρα σας με δείπνο στο εστιατόριό μας."
+          },
+          "image": {
+            "url": "/images/getaways/kalavryta.jpg"
+          },
+          "image_alt": {
+            "en": "Snow-covered fir forest in the mountains near Kalavryta",
+            "el": "Χιονισμένο ελατοδάσος στα βουνά κοντά στα Καλάβρυτα"
+          },
+          "image2": null,
+          "image2_alt": {
+            "en": "",
+            "el": ""
+          },
+          "show_button": true,
+          "cta": {
+            "en": "Book Now",
+            "el": "Κράτηση"
+          },
+          "cta_url": "https://althearesort.reserve-online.net/"
+        },
         "rooms_showcase": {
           "label": {
             "en": "Accommodation",
@@ -2117,6 +2154,10 @@
           "direct_booking": {
             "en": "Reasons to book directly",
             "el": ""
+          },
+          "getaways": {
+            "en": "Short getaways",
+            "el": "Κοντινές αποδράσεις"
           }
         },
         "pages": {
