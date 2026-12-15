@@ -24,5 +24,9 @@ A seasonal homepage section promoting winter stays at Althea as a base for two n
 ## Builder's calls (marked)
 - Heading = the section title ("Short Getaways" / "Κοντινές αποδράσεις"), label above it a short eyebrow ("Winter 2026–27" / "Χειμώνας 2026–27") — editable.
 - Background cream (`#faf8f4`) to separate it from About (soft blue) and Rooms (white).
-- Booking button shown by default when the section is on; link empty (central booking link).
+- Booking button shown by default when the section is on.
+
+## Decided (client, 2026-12-15)
+- Button link: `https://althearesort.reserve-online.net/` (entered in the section's button link field).
+- Two optional images: Kalavryta photo now, Trikala photo later.
 - Image 1: the client's snowy fir-forest photo (Kalavryta / Chelmos), uploaded to the cms media library and also kept in `/public/images/getaways/` for the outage fallback. Image 2 (Trikala) stays empty until the client supplies it.
