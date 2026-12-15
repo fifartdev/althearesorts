@@ -6018,7 +6018,52 @@
         }
       }
     ],
-    "althea_spa_package": [],
+    "althea_spa_package": [
+      {
+        "slug": "weekend-spa-getaway",
+        "title": "Althea Weekend Spa Getaway",
+        "excerpt": "",
+        "menuOrder": 0,
+        "image": {
+          "url": "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=80"
+        },
+        "fields": {
+          "title": {
+            "en": "Althea Weekend <em>Spa Getaway</em>",
+            "el": "Althea Weekend <em>Spa Getaway</em>"
+          },
+          "body": {
+            "en": "Treat yourself or the ones you love and care for by booking a 2 or 3-day package at Althea Exclusive Resort & Spa, and experience the treatments and services of the Ocean Spa, only one hour away from Athens.",
+            "el": "Κάντε ένα δώρο στον εαυτό σας και σε όσους αγαπάτε, ένα διήμερο ή τριήμερο πακέτο στο Althea Exclusive Resort & Spa, και απολαύστε τις θεραπείες του Ocean Spa, μόλις μία ώρα μακριά από την Αθήνα."
+          },
+          "includes_label": {
+            "en": "The package includes",
+            "el": "Το πακέτο περιλαμβάνει"
+          },
+          "includes": {
+            "en": "Detox herbal beverage before each massage session\nOne 45-minute relaxing massage per person per night (appointment required)\nFree access to the sauna and the heated indoor pool with hydrojet jacuzzi (appointment required)\n15% discount on all food and beverage during your stay\nFree room upgrade, subject to availability on the day of arrival\nLate check-out until 14:00",
+            "el": "Detox αφέψημα βοτάνων πριν από κάθε θεραπεία\nΈνα 45λεπτο χαλαρωτικό μασάζ ανά άτομο ανά διανυκτέρευση (κατόπιν ραντεβού)\nΔωρεάν πρόσβαση στη σάουνα και στην εσωτερική θερμαινόμενη πισίνα με hydrojet jacuzzi (κατόπιν ραντεβού)\n15% έκπτωση σε όλες τις καταναλώσεις φαγητού και ποτού κατά τη διάρκεια της παραμονής σας\nΔωρεάν αναβάθμιση δωματίου, βάσει διαθεσιμότητας, την ημέρα της άφιξης\nLate check-out έως τις 14:00"
+          },
+          "note_title": {
+            "en": "",
+            "el": ""
+          },
+          "note_text": {
+            "en": "",
+            "el": ""
+          },
+          "cta_label": {
+            "en": "Book Now",
+            "el": "Κράτηση"
+          },
+          "booking_url": "",
+          "image_alt": {
+            "en": "Treatment cabin at the Ocean Spa, Althea Resorts",
+            "el": "Καμπίνα θεραπειών στο Ocean Spa, Althea Resorts"
+          }
+        }
+      }
+    ],
     "althea_reason": [
       {
         "slug": "reason-1",
