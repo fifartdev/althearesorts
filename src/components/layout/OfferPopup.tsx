@@ -23,7 +23,8 @@ function recentlyClosed(id: string) {
 /**
  * Offer pop-up, switched on per offer in WordPress ("Show as pop-up on every page").
  * Shows on every page (and every page change) until the visitor closes it with the X, a click
- * outside, Esc or one of its buttons; then it stays hidden for an hour.
+ * outside, Esc or one of its buttons; then it stays hidden for an hour. Not shown on a page opened
+ * at a section link (#anchor), so the section is not covered.
  */
 export function OfferPopup({ offer }: { offer: OfferPopupData }) {
   const pathname = usePathname()
@@ -31,7 +32,8 @@ export function OfferPopup({ offer }: { offer: OfferPopupData }) {
   const closeRef = useRef<HTMLButtonElement>(null)
 
   useEffect(() => {
-    if (recentlyClosed(offer.id)) return
+    // A link to a section (e.g. a campaign link to /spa#spa-menu) should land on that section uncovered.
+    if (recentlyClosed(offer.id) || window.location.hash) return
     const timer = setTimeout(() => setOpen(true), DELAY_MS)
     return () => clearTimeout(timer)
   }, [pathname, offer.id])
@@ -47,7 +49,7 @@ export function OfferPopup({ offer }: { offer: OfferPopupData }) {
 
   useEffect(() => {
     if (!open) return
-    closeRef.current?.focus()
+    closeRef.current?.focus({ preventScroll: true })
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && close()
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)

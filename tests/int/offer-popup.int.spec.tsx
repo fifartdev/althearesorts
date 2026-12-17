@@ -38,6 +38,25 @@ describe('OfferPopup', () => {
     vi.useRealTimers()
   })
 
+  it('does not show when the visitor lands on a section link (e.g. /spa#spa-menu)', () => {
+    window.history.replaceState(null, '', '/spa#spa-menu')
+    try {
+      render(<OfferPopup offer={offer} />)
+      showAfterDelay()
+      expect(dialog()).toBeNull()
+    } finally {
+      window.history.replaceState(null, '', '/')
+    }
+  })
+
+  it('focuses its close button without scrolling the page', () => {
+    const focus = vi.spyOn(HTMLElement.prototype, 'focus')
+    render(<OfferPopup offer={offer} />)
+    showAfterDelay()
+    expect(focus).toHaveBeenCalledWith({ preventScroll: true })
+    focus.mockRestore()
+  })
+
   it('shows the offer on a first visit, with its list and buttons', () => {
     render(<OfferPopup offer={offer} />)
     expect(dialog()).toBeNull()
