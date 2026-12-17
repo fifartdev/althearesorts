@@ -272,7 +272,7 @@
           }
         },
         "getaways": {
-          "show": false,
+          "show": true,
           "label": {
             "en": "Winter 2026/27",
             "el": "Χειμώνας 2026/27"
@@ -286,8 +286,8 @@
             "el": "Χειμερινή διαμονή ανάμεσα σε 2 δημοφιλείς προορισμούς (Τρίκαλα Κορινθίας και Καλάβρυτα)"
           },
           "paragraphs": {
-            "en": "Make Althea Exclusive Resort & Spa in Ano Loutro, Xylokastro, your base for exploring two of the most popular ski resort areas of Greece. Trikala Korinthias along with the Ziria Ski Center, or the traditional and historic village of Kalavryta along with the Chelmos Ski Center.\n\nAfter a day of exploring breathtaking mountains and landscapes, unwind with a spa treatment and round off the evening with dinner at our restaurant.",
-            "el": "Με αφετηρία το Althea Exclusive Resort & Spa στο Άνω Λουτρό Ξυλοκάστρου, ανακαλύψτε τα ορεινά χωριά των Τρικάλων Κορινθίας και το χιονοδρομικό της Ζήρειας ή τον παραδοσιακό οικισμό των Καλαβρύτων και το χιονοδρομικό του Χελμού, σε απόσταση μισής έως μίας ώρας από το ξενοδοχείο.\n\nΜετά τις εξορμήσεις σας, χαλαρώστε με μια θεραπεία στο spa και ολοκληρώστε τη μέρα σας με δείπνο στο εστιατόριό μας."
+            "en": "Make Althea Exclusive Resort &amp; Spa in Ano Loutro, Xylokastro, your base for exploring two of the most popular ski resort areas of Greece. Trikala Korinthias along with the Ziria Ski Center, or the traditional and historic village of Kalavryta along with the Chelmos Ski Center.\n\nAfter a day of exploring breathtaking mountains and landscapes, unwind with a spa treatment and round off the evening with dinner at our restaurant.",
+            "el": "Με αφετηρία το Althea Exclusive Resort &amp; Spa στο Άνω Λουτρό Ξυλοκάστρου, ανακαλύψτε τα ορεινά χωριά των Τρικάλων Κορινθίας και το χιονοδρομικό της Ζήρειας ή τον παραδοσιακό οικισμό των Καλαβρύτων και το χιονοδρομικό του Χελμού, σε απόσταση μισής έως μίας ώρας από το ξενοδοχείο.\n\nΜετά τις εξορμήσεις σας, χαλαρώστε με μια θεραπεία στο spa και ολοκληρώστε τη μέρα σας με δείπνο στο εστιατόριό μας."
           },
           "image": {
             "url": "/images/getaways/kalavryta.jpg"
@@ -1176,12 +1176,22 @@
             "el": "Το Ocean Spa διαθέτει δύο μονά δωμάτια θεραπείας και ένα διπλό. Όλες οι θεραπείες χρησιμοποιούν φόρμουλες Oceanis — μασάζ, τελετουργικά σώματος και θεραπείες προσώπου σχεδιασμένες για το δέρμα και την εποχή."
           },
           "cabin_cta": {
-            "en": "Book This Cabin",
-            "el": "Κλείστε αυτό το Δωμάτιο"
+            "en": "View Treatments",
+            "el": "Δείτε τις θεραπείες"
           },
           "cta": {
-            "en": "Book a Treatment",
-            "el": "Κλείστε Θεραπεία"
+            "en": "View Treatments",
+            "el": "Δείτε τις θεραπείες"
+          }
+        },
+        "visitors": {
+          "heading": {
+            "en": "A spa break after a day in Trikala Korinthias",
+            "el": "Μια στάση για spa μετά την εκδρομή στα Τρίκαλα Κορινθίας"
+          },
+          "body": {
+            "en": "Staying in Trikala Korinthias or heading back from Ziria? Ocean Spa at Althea also welcomes guests staying elsewhere. Browse the treatment menu below and request an appointment for the treatment of your choice.",
+            "el": "Μένετε στα Τρίκαλα Κορινθίας ή επιστρέφετε από τη Ζήρεια; Στο Ocean Spa του Althea υποδεχόμαστε και εξωτερικούς επισκέπτες. Δείτε τις θεραπείες μας στον κατάλογο παρακάτω και ζητήστε ραντεβού για εκείνη που σας ενδιαφέρει."
           }
         },
         "menu": {
@@ -1219,6 +1229,27 @@
           "close_label": {
             "en": "Close",
             "el": "Κλείσιμο"
+          },
+          "request_label": {
+            "en": "Request a Spa Appointment",
+            "el": "Ζητήστε ραντεβού spa"
+          },
+          "request_email": "spa@althearesorts.com",
+          "request_subject": {
+            "en": "Ocean Spa Appointment Request",
+            "el": "Αίτημα ραντεβού – Ocean Spa"
+          },
+          "request_body": {
+            "en": "Full name:\nTreatment of interest:\nPreferred date and time:\nNumber of guests:\nContact phone number:",
+            "el": "Ονοματεπώνυμο:\nΘεραπεία που σας ενδιαφέρει:\nΠροτιμώμενη ημερομηνία και ώρα:\nΑριθμός ατόμων:\nΤηλέφωνο επικοινωνίας:"
+          },
+          "call_label": {
+            "en": "Call Us",
+            "el": "Καλέστε μας"
+          },
+          "appointment_note": {
+            "en": "Your appointment is confirmed once you hear back from our team.",
+            "el": "Το ραντεβού σας οριστικοποιείται μετά από επιβεβαίωση της ομάδας μας."
           }
         },
         "packages": {

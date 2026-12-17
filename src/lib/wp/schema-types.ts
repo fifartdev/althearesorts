@@ -345,6 +345,10 @@ export type SpaPage = {
     cabin_cta: { en: string; el: string }
     cta: { en: string; el: string }
   }
+  visitors: {
+    heading: { en: string; el: string }
+    body: { en: string; el: string }
+  }
   menu: {
     label: { en: string; el: string }
     heading: { en: string; el: string }
@@ -355,6 +359,12 @@ export type SpaPage = {
     open_label: { en: string; el: string }
     download_label: { en: string; el: string }
     close_label: { en: string; el: string }
+    request_label: { en: string; el: string }
+    request_email: string
+    request_subject: { en: string; el: string }
+    request_body: { en: string; el: string }
+    call_label: { en: string; el: string }
+    appointment_note: { en: string; el: string }
   }
   packages: {
     label: { en: string; el: string }

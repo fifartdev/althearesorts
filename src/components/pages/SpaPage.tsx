@@ -6,8 +6,10 @@ import { GoldLine } from '@/components/ui/GoldLine'
 import { FinalBookingCTA } from '@/components/sections/FinalBookingCTA'
 import { SpaMenuLightbox } from '@/components/ui/SpaMenuLightbox'
 import { SpaPackages } from '@/components/sections/SpaPackages'
+import { SPA_MENU_ID, SpaAppointmentView } from '@/components/sections/SpaAppointmentView'
+import { SpaVisitorsView } from '@/components/sections/SpaVisitorsView'
 import { buildSpaSchema } from '@/lib/seo'
-import { getItems, getPage, getSettings, src } from '@/lib/wp/api'
+import { getItems, getPage, getSettings, src, tr } from '@/lib/wp/api'
 import { getLabels } from '@/lib/wp/site'
 import { Paragraphs, Rich, spaced } from '@/lib/wp/Rich'
 import type { Locale } from '@/lib/wp/schema-types'
@@ -23,7 +25,8 @@ export async function SpaPage({ locale }: { locale: Locale }) {
   const [c, items, settings] = await Promise.all([getPage('spa'), getItems('althea_spa_item'), getSettings()])
   const facilities = items.filter((i) => i.fields.kind === 'facility')
   const cabins = items.filter((i) => i.fields.kind === 'cabin')
-  const { hero, space, pool_break, treatments, menu, philosophy, crosslink } = c
+  const { hero, space, pool_break, treatments, visitors, menu, philosophy, crosslink } = c
+  const t = (v: { en: string; el: string }) => tr(v, locale)
 
   return (
     <>
@@ -178,9 +181,7 @@ export async function SpaPage({ locale }: { locale: Locale }) {
                     <h3 className="font-editorial text-xl font-light text-white mb-4">{cabin.fields.name[locale]}</h3>
                     <p className="text-sm font-light text-white/60 leading-relaxed mb-6">{cabin.fields.desc[locale]}</p>
                     <a
-                      href={settings.booking_url}
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      href={`#${SPA_MENU_ID}`}
                       className="inline-flex items-center gap-3 text-xs uppercase tracking-[0.2em] text-[#ad8b27] border-b border-[#ad8b27]/40 pb-1 hover:border-[#ad8b27] transition-colors duration-300"
                     >
                       {treatments.cabin_cta[locale]}
@@ -196,9 +197,7 @@ export async function SpaPage({ locale }: { locale: Locale }) {
 
           <ScrollReveal delay={200} className="mt-12 text-center">
             <a
-              href={settings.booking_url}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={`#${SPA_MENU_ID}`}
               className="inline-flex items-center gap-2 h-11 px-10
                          text-xs uppercase tracking-[0.2em]
                          bg-[#ad8b27] text-white border border-[#ad8b27]
@@ -211,8 +210,11 @@ export async function SpaPage({ locale }: { locale: Locale }) {
         </div>
       </section>
 
-      {/* Spa Menu */}
-      <section className="section-padding bg-white">
+      {/* Guests staying elsewhere (hidden when empty) */}
+      <SpaVisitorsView heading={t(visitors.heading)} body={t(visitors.body)} />
+
+      {/* Spa Menu (campaign links point at this anchor) */}
+      <section id={SPA_MENU_ID} className="section-padding bg-white">
         <div className="container-luxury">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>
@@ -245,6 +247,15 @@ export async function SpaPage({ locale }: { locale: Locale }) {
               />
             </ScrollReveal>
           </div>
+          <SpaAppointmentView
+            requestLabel={t(menu.request_label)}
+            email={menu.request_email}
+            subject={t(menu.request_subject)}
+            body={t(menu.request_body)}
+            callLabel={t(menu.call_label)}
+            phone={settings.phone}
+            note={t(menu.appointment_note)}
+          />
         </div>
       </section>
 

@@ -543,8 +543,12 @@
         { "key": "label", "type": "text", "label": "Label", "l": true },
         { "key": "heading", "type": "html", "label": "Heading", "l": true },
         { "key": "body", "type": "html", "label": "Text", "l": true },
-        { "key": "cabin_cta", "type": "text", "label": "Cabin button", "l": true },
-        { "key": "cta", "type": "text", "label": "Main button", "l": true }
+        { "key": "cabin_cta", "type": "text", "label": "Cabin button", "l": true, "help": "Scrolls to the spa menu (Treatments & Pricing) on this page." },
+        { "key": "cta", "type": "text", "label": "Main button", "l": true, "help": "Scrolls to the spa menu (Treatments & Pricing) on this page." }
+      ]},
+      { "key": "visitors", "label": "Guests staying elsewhere (above the spa menu)", "fields": [
+        { "key": "heading", "type": "html", "label": "Heading", "l": true, "help": "Leave heading and text empty to hide this block." },
+        { "key": "body", "type": "html", "label": "Text", "l": true }
       ]},
       { "key": "menu", "label": "Spa menu", "fields": [
         { "key": "label", "type": "text", "label": "Label", "l": true },
@@ -555,7 +559,13 @@
         { "key": "image_alt", "type": "text", "label": "Menu image alt", "l": true },
         { "key": "open_label", "type": "text", "label": "\"Open in new tab\" button", "l": true },
         { "key": "download_label", "type": "text", "label": "\"Download\" button", "l": true },
-        { "key": "close_label", "type": "text", "label": "\"Close\" button", "l": true }
+        { "key": "close_label", "type": "text", "label": "\"Close\" button", "l": true },
+        { "key": "request_label", "type": "text", "label": "Appointment request button", "l": true, "help": "Opens a new email to the address below. Empty = button hidden." },
+        { "key": "request_email", "type": "text", "label": "Appointment request email address", "help": "e.g. spa@althearesorts.com. Empty = button hidden." },
+        { "key": "request_subject", "type": "text", "label": "Appointment email subject", "l": true },
+        { "key": "request_body", "type": "textarea", "label": "Appointment email prefilled text", "l": true, "help": "One line per detail the guest should fill in." },
+        { "key": "call_label", "type": "text", "label": "\"Call us\" button", "l": true, "help": "Calls the main phone number (Settings). Empty = button hidden." },
+        { "key": "appointment_note", "type": "text", "label": "Note under the buttons", "l": true }
       ]},
       { "key": "packages", "label": "Spa packages", "fields": [
         { "key": "label", "type": "text", "label": "Label", "l": true },
