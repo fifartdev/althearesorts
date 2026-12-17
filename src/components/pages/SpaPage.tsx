@@ -26,7 +26,8 @@ export async function SpaPage({ locale }: { locale: Locale }) {
   const facilities = items.filter((i) => i.fields.kind === 'facility')
   const cabins = items.filter((i) => i.fields.kind === 'cabin')
   const { hero, space, pool_break, treatments, visitors, menu, philosophy, crosslink } = c
-  const t = (v: { en: string; el: string }) => tr(v, locale)
+  // Optional chaining: a build cache from before these fields existed must not crash the page.
+  const t = (v?: { en: string; el: string }) => (v ? tr(v, locale) : '')
 
   return (
     <>
@@ -211,7 +212,7 @@ export async function SpaPage({ locale }: { locale: Locale }) {
       </section>
 
       {/* Guests staying elsewhere (hidden when empty) */}
-      <SpaVisitorsView heading={t(visitors.heading)} body={t(visitors.body)} />
+      <SpaVisitorsView heading={t(visitors?.heading)} body={t(visitors?.body)} />
 
       {/* Spa Menu (campaign links point at this anchor) */}
       <section id={SPA_MENU_ID} className="section-padding bg-white">
@@ -249,7 +250,7 @@ export async function SpaPage({ locale }: { locale: Locale }) {
           </div>
           <SpaAppointmentView
             requestLabel={t(menu.request_label)}
-            email={menu.request_email}
+            email={menu.request_email ?? ''}
             subject={t(menu.request_subject)}
             body={t(menu.request_body)}
             callLabel={t(menu.call_label)}
