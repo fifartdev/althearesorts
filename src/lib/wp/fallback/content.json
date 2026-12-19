@@ -6067,13 +6067,17 @@
             "en": "Treat yourself or the ones you love and care for by booking a 2 or 3-day package at Althea Exclusive Resort & Spa, and experience the treatments and services of the Ocean Spa, only one hour away from Athens.",
             "el": "Κάντε ένα δώρο στον εαυτό σας και σε όσους αγαπάτε, ένα διήμερο ή τριήμερο πακέτο στο Althea Exclusive Resort & Spa, και απολαύστε τις θεραπείες του Ocean Spa, μόλις μία ώρα μακριά από την Αθήνα."
           },
+          "options": {
+            "en": "One-night stay | One 30-minute therapy per person per stay (appointment required)\nTwo-night stay | One 45-minute deep tissue massage per person per stay (appointment required)",
+            "el": "Παραμονή μίας διανυκτέρευσης | Μία θεραπεία 30 λεπτών ανά άτομο (κατόπιν ραντεβού)\nΠαραμονή δύο διανυκτερεύσεων | Ένα χαλαρωτικό μασάζ 45 λεπτών ανά άτομο (κατόπιν ραντεβού)"
+          },
           "includes_label": {
-            "en": "The package includes",
-            "el": "Το πακέτο περιλαμβάνει"
+            "en": "Additional services for one- or two-night stays",
+            "el": "Επιπλέον παροχές για μία ή δύο διανυκτερεύσεις"
           },
           "includes": {
-            "en": "Detox herbal beverage before each massage session\nOne 45-minute relaxing massage per person per night (appointment required)\nFree access to the sauna and the heated indoor pool with hydrojet jacuzzi (appointment required)\n15% discount on all food and beverage during your stay\nFree room upgrade, subject to availability on the day of arrival\nLate check-out until 14:00",
-            "el": "Detox αφέψημα βοτάνων πριν από κάθε θεραπεία\nΈνα 45λεπτο χαλαρωτικό μασάζ ανά άτομο ανά διανυκτέρευση (κατόπιν ραντεβού)\nΔωρεάν πρόσβαση στη σάουνα και στην εσωτερική θερμαινόμενη πισίνα με hydrojet jacuzzi (κατόπιν ραντεβού)\n15% έκπτωση σε όλες τις καταναλώσεις φαγητού και ποτού κατά τη διάρκεια της παραμονής σας\nΔωρεάν αναβάθμιση δωματίου, βάσει διαθεσιμότητας, την ημέρα της άφιξης\nLate check-out έως τις 14:00"
+            "en": "Detox herbal beverage before each therapy or massage treatment\nFree access to the sauna and the heated indoor pool with hydro-jet jacuzzi (appointment required)\n15% discount on all food and beverage during your stay\nFree room upgrade, subject to availability on the day of arrival\nLate check-out until 14:00",
+            "el": "Detox αφέψημα βοτάνων πριν από κάθε θεραπεία\nΔωρεάν πρόσβαση (κατόπιν ραντεβού) στη σάουνα και στην εσωτερική θερμαινόμενη πισίνα με hydro-jet jacuzzi\n15% έκπτωση σε όλες τις καταναλώσεις φαγητού και ποτού κατά τη διάρκεια της παραμονής σας\nΔωρεάν αναβάθμιση δωματίου, βάσει διαθεσιμότητας, την ημέρα της άφιξης\nLate check-out έως τις 14:00"
           },
           "note_title": {
             "en": "",
