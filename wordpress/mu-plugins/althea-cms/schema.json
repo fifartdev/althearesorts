@@ -178,6 +178,7 @@
       "fields": [
         { "key": "title", "type": "html", "label": "Title", "l": true, "help": "Shown as the package heading. <em>italic</em> for a second line style." },
         { "key": "body", "type": "textarea", "label": "Intro", "l": true },
+        { "key": "options", "type": "lines", "label": "Stay options", "l": true, "help": "Optional. One option per line as: Heading | Text, e.g. One-night stay | One 30-minute therapy per person. Shown side by side above the list below." },
         { "key": "includes_label", "type": "text", "label": "'Included' heading", "l": true, "help": "e.g. The package includes." },
         { "key": "includes", "type": "lines", "label": "Included in the package", "l": true, "help": "One item per line." },
         { "key": "note_title", "type": "text", "label": "Note title", "l": true, "help": "Optional note under the button." },

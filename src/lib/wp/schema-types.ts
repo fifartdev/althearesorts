@@ -897,6 +897,7 @@ export type OfferFields = {
 export type SpaPackageFields = {
   title: { en: string; el: string }
   body: { en: string; el: string }
+  options: { en: string; el: string }
   includes_label: { en: string; el: string }
   includes: { en: string; el: string }
   note_title: { en: string; el: string }

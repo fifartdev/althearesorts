@@ -37,6 +37,10 @@ export function SpaPackagesView({ locale, label, heading, ariaLabel, bookingUrl,
             const f = pkg.fields
             const t = (field: { en: string; el?: string }) => tr(field, locale)
             const includes = splitLines(t(f.includes))
+            const options = splitLines(t(f.options ?? { en: '' })).map((line) => {
+              const at = line.indexOf('|')
+              return at < 0 ? { heading: '', text: line } : { heading: line.slice(0, at).trim(), text: line.slice(at + 1).trim() }
+            })
             const imageFirst = i % 2 === 1
             return (
               <div key={pkg.slug} className={`grid grid-cols-1 gap-16 items-center ${pkg.image ? 'lg:grid-cols-2' : ''}`}>
@@ -51,6 +55,16 @@ export function SpaPackagesView({ locale, label, heading, ariaLabel, bookingUrl,
                   </ScrollReveal>
                   <ScrollReveal delay={120}>
                     {t(f.body) && <p className="text-body-refined mb-8 whitespace-pre-line">{t(f.body)}</p>}
+                    {options.length > 0 && (
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">
+                        {options.map((o, k) => (
+                          <div key={k} data-stay-option className="border border-[#e8e4dd] bg-white p-6">
+                            {o.heading && <h4 className="text-label-upper text-[#ad8b27] mb-3">{o.heading}</h4>}
+                            <p className="text-sm font-light text-[#102027] leading-relaxed">{o.text}</p>
+                          </div>
+                        ))}
+                      </div>
+                    )}
                     {includes.length > 0 && (
                       <div className="mb-10">
                         {t(f.includes_label) && <span className="text-label-upper text-[#ad8b27] block mb-4">{t(f.includes_label)}</span>}
